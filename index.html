@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход в систему — CyberAuth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="login-container">
+        <!-- Декоративное неоновое свечение на фоне -->
+        <div class="glow-bg"></div>
+
+        <form class="login-form" onsubmit="return false;">
+            <header class="form-header">
+                <h2>Войти в сеть</h2>
+                <p>Введите ваши данные для авторизации</p>
+            </header>
+
+            <!-- Поле Email -->
+            <div class="input-group">
+                <input type="email" required placeholder=" ">
+                <label>Электронная почта</label>
+                <span class="input-line"></span>
+            </div>
+
+            <!-- Поле Пароль -->
+            <div class="input-group">
+                <input type="password" required placeholder=" ">
+                <label>Пароль</label>
+                <span class="input-line"></span>
+            </div>
+
+            <!-- Ссылки под полями -->
+            <div class="form-actions">
+                <label class="remember-me">
+                    <input type="checkbox"> Запомнить меня
+                </label>
+                <a href="#" class="forgot-pass">Забыли пароль?</a>
+            </div>
+
+            <!-- Кнопка отправки -->
+            <button type="submit" class="submit-btn">Подключиться</button>
+
+            <!-- Альтернативная регистрация -->
+            <p class="signup-text">У вас нет аккаунта? <a href="#">Создать</a></p>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>GitHub Daily Commit #9</p>
+    </footer>
+
+</body>
+</html>
+
